@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro Rápido de Ventas</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Venta Rápida ⚡</h1>
+    </header>
+
+    <main>
+        <form id="registroVentaForm">
+            
+            <label for="productoInput">Producto:</label>
+            <input type="text" id="productoInput" 
+                   list="productosList" 
+                   placeholder="Escriba 2 o 3 letras del producto..." required>
+            <datalist id="productosList"></datalist>
+
+            <div id="confirmacionProducto" class="confirmacion-text"></div>
+
+            <label>Cantidad:</label>
+            <div id="cantidadSelector" class="selector-botones">
+                <button type="button" class="btn-cantidad" data-cantidad="1">1</button>
+                <button type="button" class="btn-cantidad" data-cantidad="2">2</button>
+                <button type="button" class="btn-cantidad" data-cantidad="3">3</button>
+                
+                <input type="number" id="cantidadManual" min="1" placeholder="Otra Cantidad" value="1" required>
+            </div>
+            
+            <label for="colorInput">Color/Obs (opcional):</label>
+            <input type="text" id="colorInput" placeholder="Ej: Verde con azul o defectuoso">
+            
+            <button type="submit" id="btnEnviar" class="btn-principal">
+                REGISTRAR VENTA
+            </button>
+        </form>
+
+        <div id="estadoMensaje" class="mensaje-oculto"></div>
+    </main>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+}
+
+header {
+    background-color: #3f51b5;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+main {
+    padding: 20px;
+    max-width: 600px;
+    margin: auto;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #333;
+}
+
+input[type="text"], input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    box-sizing: border-box;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+/* Estilos para el selector de cantidad táctil */
+.selector-botones {
+    display: flex;
+    gap: 10px;
+    margin-top: 5px;
+}
+
+.btn-cantidad {
+    flex: 1; /* Distribuye el espacio uniformemente */
+    padding: 15px 5px;
+    font-size: 18px;
+    background-color: #e0e0e0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-cantidad.activo {
+    background-color: #4CAF50; /* Verde cuando está seleccionado */
+    color: white;
+    border-color: #4CAF50;
+}
+
+#cantidadManual {
+    flex: 2; /* Un poco más de espacio para la entrada manual */
+}
+
+/* Botón principal de envío */
+.btn-principal {
+    width: 100%;
+    padding: 15px;
+    margin-top: 30px;
+    background-color: #f44336; /* Rojo para visibilidad */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-principal:hover {
+    background-color: #d32f2f;
+}
+
+/* Mensajes de estado */
+.mensaje-oculto {
+    padding: 10px;
+    margin-top: 20px;
+    text-align: center;
+    border-radius: 5px;
+    font-weight: bold;
+    display: none;
+}
+
+.mensaje-exito {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+    display: block !important;
+}
+
+.confirmacion-text {
+    margin-top: 5px;
+    font-style: italic;
+    color: #3f51b5;
+    min-height: 1.2em; /* Mantiene el espacio */
+}
